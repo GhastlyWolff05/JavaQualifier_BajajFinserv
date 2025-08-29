@@ -1,0 +1,10 @@
+app:
+  user:
+    name: "John Doe"
+    regNo: "REG12347"
+    email: "john@example.com"
+  endpoints:
+    generate: "https://bfhldevapigw.healthrx.co.in/hiring/generateWebhook/JAVA"
+    submit:   "https://bfhldevapigw.healthrx.co.in/hiring/testWebhook/JAVA"
+  db:
+    dialect: "postgres" 
